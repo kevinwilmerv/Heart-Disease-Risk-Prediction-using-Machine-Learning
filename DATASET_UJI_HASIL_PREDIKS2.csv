@@ -1,0 +1,101 @@
+age,sex,chest_pain_type,resting_blood_pressure,cholestoral,fasting_blood_sugar,rest_ecg,Max_heart_rate,exercise_induced_angina,oldpeak,slope,vessels_colored_by_flourosopy,thalassemia,predicted_target
+62,Female,Typical angina,123,210,Lower than 120 mg/ml,ST-T wave abnormality,162,No,0.0,Downsloping,Zero,Fixed Defect,1
+53,Female,Non-anginal pain,128,217,Lower than 120 mg/ml,Normal,114,No,0.0,Downsloping,Zero,No,1
+55,Male,Typical angina,160,292,Lower than 120 mg/ml,Normal,146,Yes,0.8,Flat,One,Reversable Defect,0
+51,Female,Atypical angina,119,247,Lower than 120 mg/ml,ST-T wave abnormality,163,No,1.1,Downsloping,Zero,Fixed Defect,1
+48,Male,Typical angina,130,252,Greater than 120 mg/ml,Normal,150,Yes,0.0,Downsloping,Two,Reversable Defect,0
+74,Female,Atypical angina,120,267,Lower than 120 mg/ml,Normal,121,Yes,0.24,Downsloping,One,Fixed Defect,1
+65,Male,Typical angina,122,247,Lower than 120 mg/ml,Normal,97,Yes,2.14,Upsloping,One,Fixed Defect,0
+67,Male,Typical angina,120,230,Lower than 120 mg/ml,Normal,128,Yes,2.59,Flat,Two,Reversable Defect,0
+48,Male,Non-anginal pain,124,256,Greater than 120 mg/ml,ST-T wave abnormality,176,No,0.01,Downsloping,Two,Fixed Defect,1
+70,Male,Typical angina,145,184,Lower than 120 mg/ml,ST-T wave abnormality,125,Yes,2.63,Upsloping,Zero,Reversable Defect,0
+60,Female,Non-anginal pain,100,319,Lower than 120 mg/ml,ST-T wave abnormality,160,No,0.04,Downsloping,One,Fixed Defect,1
+59,Male,Typical angina,170,329,Lower than 120 mg/ml,Normal,141,Yes,3.33,Upsloping,Zero,Reversable Defect,0
+42,Male,Atypical angina,120,297,Lower than 120 mg/ml,ST-T wave abnormality,163,No,0.0,Downsloping,Zero,Fixed Defect,1
+56,Male,Non-anginal pain,152,128,Greater than 120 mg/ml,ST-T wave abnormality,174,No,0.28,Downsloping,One,Reversable Defect,1
+55,Male,Typical angina,132,183,Lower than 120 mg/ml,Normal,107,Yes,2.12,Flat,One,Normal,0
+57,Female,Atypical angina,130,238,Lower than 120 mg/ml,Normal,174,No,0.0,Flat,One,Fixed Defect,1
+61,Male,Typical angina,120,258,Lower than 120 mg/ml,ST-T wave abnormality,141,Yes,3.69,Flat,One,Reversable Defect,0
+41,Male,Atypical angina,119,156,Lower than 120 mg/ml,ST-T wave abnormality,182,No,0.01,Downsloping,Zero,Fixed Defect,1
+52,Male,Non-anginal pain,173,198,Greater than 120 mg/ml,ST-T wave abnormality,162,No,0.57,Downsloping,Zero,Reversable Defect,1
+53,Male,Typical angina,111,239,Lower than 120 mg/ml,ST-T wave abnormality,126,Yes,2.8,Flat,One,Reversable Defect,0
+58,Female,Typical angina,129,309,Lower than 120 mg/ml,Normal,159,No,0.12,Downsloping,One,Fixed Defect,0
+60,Male,Typical angina,129,248,Lower than 120 mg/ml,ST-T wave abnormality,145,Yes,1.5,Downsloping,One,Reversable Defect,0
+58,Male,Atypical angina,121,286,Lower than 120 mg/ml,Normal,159,No,1.79,Flat,Zero,Fixed Defect,0
+45,Male,Typical angina,139,307,Lower than 120 mg/ml,ST-T wave abnormality,122,Yes,1.86,Flat,Two,Reversable Defect,0
+57,Female,Typical angina,129,302,Lower than 120 mg/ml,Normal,158,No,0.04,Downsloping,One,Fixed Defect,0
+38,Male,Non-anginal pain,140,178,Lower than 120 mg/ml,ST-T wave abnormality,172,No,0.08,Downsloping,Four,Fixed Defect,1
+47,Female,Non-anginal pain,129,275,Lower than 120 mg/ml,ST-T wave abnormality,140,No,0.14,Downsloping,Zero,Fixed Defect,1
+52,Male,Non-anginal pain,138,220,Lower than 120 mg/ml,ST-T wave abnormality,170,No,0.04,Downsloping,Four,Fixed Defect,1
+63,Female,Typical angina,150,405,Lower than 120 mg/ml,Normal,155,No,4.06,Flat,Three,Reversable Defect,0
+61,Female,Typical angina,130,332,Lower than 120 mg/ml,Normal,170,No,0.0,Downsloping,Zero,Fixed Defect,0
+59,Male,Non-anginal pain,125,216,Greater than 120 mg/ml,ST-T wave abnormality,134,No,2.13,Flat,One,Normal,0
+52,Female,Non-anginal pain,140,309,Lower than 120 mg/ml,Normal,141,No,1.38,Downsloping,One,Fixed Defect,0
+48,Male,Atypical angina,109,229,Lower than 120 mg/ml,ST-T wave abnormality,168,No,0.98,Upsloping,Zero,Reversable Defect,0
+53,Female,Non-anginal pain,128,214,Lower than 120 mg/ml,Normal,114,No,0.04,Downsloping,Zero,No,1
+42,Male,Typical angina,139,232,Lower than 120 mg/ml,ST-T wave abnormality,179,No,0.09,Downsloping,Zero,Fixed Defect,1
+55,Male,Atypical angina,131,223,Lower than 120 mg/ml,Normal,163,No,0.0,Downsloping,Zero,Reversable Defect,1
+57,Female,Typical angina,127,298,Lower than 120 mg/ml,Normal,158,No,0.1,Downsloping,One,Fixed Defect,1
+65,Male,Typical angina,120,302,Lower than 120 mg/ml,Normal,151,No,0.32,Flat,Zero,Fixed Defect,1
+70,Female,Typical angina,113,147,Lower than 120 mg/ml,ST-T wave abnormality,125,No,1.5,Flat,Zero,Fixed Defect,1
+44,Male,Atypical angina,119,222,Lower than 120 mg/ml,ST-T wave abnormality,169,No,0.0,Downsloping,Zero,Fixed Defect,1
+67,Male,Typical angina,120,227,Lower than 120 mg/ml,Normal,128,Yes,2.62,Flat,Two,Reversable Defect,0
+50,Male,Typical angina,145,200,Lower than 120 mg/ml,Normal,126,Yes,0.9,Flat,Zero,Reversable Defect,1
+65,Male,Typical angina,119,178,Lower than 120 mg/ml,ST-T wave abnormality,140,No,0.28,Downsloping,Zero,Reversable Defect,0
+58,Male,Atypical angina,120,286,Lower than 120 mg/ml,Normal,159,No,1.79,Flat,Zero,Fixed Defect,0
+57,Female,Typical angina,170,222,Greater than 120 mg/ml,Normal,145,Yes,2.72,Flat,Two,Normal,0
+55,Male,Typical angina,141,216,Lower than 120 mg/ml,ST-T wave abnormality,111,Yes,5.64,Upsloping,Zero,Reversable Defect,0
+49,Male,Non-anginal pain,119,187,Lower than 120 mg/ml,ST-T wave abnormality,137,No,2.02,Flat,Three,Reversable Defect,0
+58,Male,Typical angina,99,232,Lower than 120 mg/ml,ST-T wave abnormality,154,No,0.04,Downsloping,One,Reversable Defect,0
+40,Male,Typical angina,152,228,Lower than 120 mg/ml,ST-T wave abnormality,180,No,0.0,Downsloping,Zero,Reversable Defect,0
+60,Male,Non-anginal pain,150,244,Greater than 120 mg/ml,ST-T wave abnormality,137,Yes,0.94,Flat,Zero,Fixed Defect,0
+43,Male,Non-anginal pain,130,312,Lower than 120 mg/ml,ST-T wave abnormality,162,No,1.9,Downsloping,One,Fixed Defect,1
+58,Male,Typical angina,128,261,Lower than 120 mg/ml,Normal,132,Yes,3.06,Flat,Two,Reversable Defect,0
+57,Male,Atypical angina,153,237,Lower than 120 mg/ml,Normal,165,No,0.0,Downsloping,One,Fixed Defect,0
+53,Male,Typical angina,140,206,Greater than 120 mg/ml,Normal,155,Yes,3.13,Upsloping,Zero,Reversable Defect,0
+48,Female,Non-anginal pain,130,271,Lower than 120 mg/ml,ST-T wave abnormality,139,No,0.17,Downsloping,Zero,Fixed Defect,1
+71,Female,Typical angina,111,148,Lower than 120 mg/ml,ST-T wave abnormality,124,No,1.55,Flat,Zero,Fixed Defect,1
+63,Female,Typical angina,110,272,Lower than 120 mg/ml,ST-T wave abnormality,169,Yes,1.79,Flat,Two,Fixed Defect,0
+60,Male,Typical angina,130,204,Lower than 120 mg/ml,Normal,132,Yes,2.34,Flat,Two,Reversable Defect,0
+59,Male,Asymptomatic,133,205,Lower than 120 mg/ml,ST-T wave abnormality,162,No,0.77,Downsloping,Two,Fixed Defect,0
+58,Male,Non-anginal pain,141,213,Greater than 120 mg/ml,Normal,164,No,0.0,Downsloping,Zero,Fixed Defect,1
+37,Male,Non-anginal pain,129,248,Lower than 120 mg/ml,ST-T wave abnormality,188,No,3.62,Upsloping,Zero,Fixed Defect,1
+58,Male,Atypical angina,126,220,Lower than 120 mg/ml,ST-T wave abnormality,146,No,0.4,Flat,Four,Reversable Defect,1
+62,Female,Typical angina,151,399,Lower than 120 mg/ml,Normal,154,No,3.96,Flat,Three,Reversable Defect,0
+60,Male,Non-anginal pain,149,240,Greater than 120 mg/ml,ST-T wave abnormality,137,Yes,1.01,Flat,Zero,Fixed Defect,0
+62,Male,Typical angina,121,266,Lower than 120 mg/ml,ST-T wave abnormality,100,Yes,1.79,Flat,Two,Reversable Defect,0
+45,Male,Typical angina,120,166,Lower than 120 mg/ml,ST-T wave abnormality,144,Yes,2.79,Upsloping,Zero,Normal,0
+39,Female,Non-anginal pain,95,203,Lower than 120 mg/ml,ST-T wave abnormality,179,No,0.04,Downsloping,Zero,Fixed Defect,1
+56,Male,Non-anginal pain,132,252,Greater than 120 mg/ml,Normal,142,Yes,0.64,Flat,One,Normal,0
+55,Male,Typical angina,140,216,Lower than 120 mg/ml,ST-T wave abnormality,111,Yes,5.57,Upsloping,Zero,Reversable Defect,0
+63,Female,Non-anginal pain,134,252,Lower than 120 mg/ml,Normal,171,No,0.0,Downsloping,Zero,Fixed Defect,1
+41,Male,Typical angina,109,176,Lower than 120 mg/ml,Normal,158,No,0.0,Downsloping,Zero,Reversable Defect,1
+64,Female,Typical angina,149,403,Lower than 120 mg/ml,Normal,155,No,3.86,Flat,Three,Reversable Defect,0
+61,Male,Typical angina,148,206,Lower than 120 mg/ml,ST-T wave abnormality,163,No,0.0,Downsloping,One,Reversable Defect,0
+57,Male,Atypical angina,120,236,Lower than 120 mg/ml,ST-T wave abnormality,179,No,0.88,Downsloping,Zero,Fixed Defect,1
+45,Female,Typical angina,138,240,Lower than 120 mg/ml,Normal,154,Yes,0.1,Flat,Zero,Fixed Defect,1
+54,Male,Non-anginal pain,121,259,Lower than 120 mg/ml,Normal,146,No,0.39,Flat,Zero,Reversable Defect,1
+64,Male,Typical angina,120,247,Lower than 120 mg/ml,Normal,97,Yes,2.23,Upsloping,One,Fixed Defect,0
+59,Male,Asymptomatic,161,271,Lower than 120 mg/ml,Normal,125,No,0.02,Downsloping,Zero,Fixed Defect,0
+57,Male,Atypical angina,124,261,Lower than 120 mg/ml,ST-T wave abnormality,144,No,0.48,Downsloping,Zero,Reversable Defect,0
+48,Male,Atypical angina,132,265,Lower than 120 mg/ml,ST-T wave abnormality,170,No,0.67,Downsloping,Zero,Fixed Defect,1
+52,Male,Typical angina,126,212,Lower than 120 mg/ml,ST-T wave abnormality,167,No,0.99,Downsloping,Two,Reversable Defect,0
+59,Male,Typical angina,139,179,Lower than 120 mg/ml,ST-T wave abnormality,161,Yes,0.0,Downsloping,One,Reversable Defect,0
+56,Female,Typical angina,179,331,Lower than 120 mg/ml,Left ventricular hypertrophy,115,Yes,3.31,Flat,Zero,Fixed Defect,0
+57,Male,Typical angina,110,332,Lower than 120 mg/ml,ST-T wave abnormality,142,Yes,3.01,Flat,One,Reversable Defect,0
+70,Male,Atypical angina,156,251,Lower than 120 mg/ml,Normal,142,No,0.0,Downsloping,Zero,Fixed Defect,1
+63,Male,Typical angina,131,325,Greater than 120 mg/ml,Normal,132,Yes,1.72,Downsloping,Three,Reversable Defect,0
+60,Female,Non-anginal pain,102,318,Lower than 120 mg/ml,ST-T wave abnormality,160,No,0.0,Downsloping,One,Fixed Defect,1
+64,Male,Typical angina,145,214,Lower than 120 mg/ml,Normal,134,No,1.94,Flat,Two,Normal,0
+52,Male,Typical angina,124,213,Lower than 120 mg/ml,ST-T wave abnormality,169,No,1.1,Downsloping,Two,Reversable Defect,0
+61,Female,Typical angina,129,328,Lower than 120 mg/ml,Normal,168,No,0.05,Downsloping,Zero,Fixed Defect,0
+57,Male,Non-anginal pain,128,228,Lower than 120 mg/ml,Normal,149,No,0.4,Flat,One,Reversable Defect,0
+54,Male,Typical angina,111,238,Lower than 120 mg/ml,ST-T wave abnormality,127,Yes,2.89,Flat,One,Reversable Defect,0
+40,Male,Asymptomatic,140,197,Lower than 120 mg/ml,ST-T wave abnormality,176,Yes,1.4,Downsloping,Zero,Reversable Defect,1
+49,Female,Typical angina,129,271,Lower than 120 mg/ml,ST-T wave abnormality,165,No,0.0,Downsloping,Zero,Fixed Defect,1
+46,Male,Atypical angina,101,198,Greater than 120 mg/ml,ST-T wave abnormality,157,No,0.09,Downsloping,Zero,Reversable Defect,1
+52,Male,Non-anginal pain,130,195,Greater than 120 mg/ml,Normal,151,No,1.23,Upsloping,Zero,Fixed Defect,0
+56,Male,Non-anginal pain,129,258,Greater than 120 mg/ml,Normal,140,Yes,0.54,Flat,One,Normal,0
+42,Male,Typical angina,136,316,Lower than 120 mg/ml,ST-T wave abnormality,127,Yes,1.79,Flat,Zero,Normal,0
+56,Female,Typical angina,200,290,Greater than 120 mg/ml,Normal,133,Yes,3.95,Upsloping,Two,Reversable Defect,0
+58,Male,Typical angina,145,220,Lower than 120 mg/ml,ST-T wave abnormality,106,No,1.92,Flat,One,Reversable Defect,0
